@@ -1,0 +1,14 @@
+torch
+torchvision
+transformers
+datasets
+pandas
+numpy
+scikit-learn
+Pillow
+pathlib
+matplotlib
+nltk
+tqdm
+ipython
+ipykernel
